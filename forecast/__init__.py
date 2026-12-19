@@ -1,6 +1,6 @@
 """The text of the weather card."""
 
-RAINY = 30
+RAINY = 80000
 
 
 def card(low: int, high: int, rain: int) -> str:
